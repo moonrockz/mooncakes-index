@@ -1,0 +1,1 @@
+{"deps":{"moonbitstack/moonxml":"0.2.1","kineticz/mbdocsupport":"0.1.0","kineticz/mbspreadsheet":"0.1.0"},"name":"kineticz/mbxlsb","readme":"README.md","yanked":false,"license":"Apache-2.0","version":"0.1.0","checksum":"30db4dd3bc8e951107a9cb99e9b3ec219c299d6a2c37aeb2c71265b0b03534c6","created_at":"2026-12-11T14:05:04.319760+00:00","yanked_reason":null,"preferred-target":"wasm"}
