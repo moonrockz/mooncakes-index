@@ -1,0 +1,1 @@
+{"deps":{"kineticz/mbxlsx":"0.1.0","kineticz/mbdocsupport":"0.1.0","kineticz/mbspreadsheet":"0.1.0"},"name":"kineticz/mbxls","readme":"README.md","yanked":false,"license":"Apache-2.0","version":"0.1.0","checksum":"0239e964b461b0b7ba74edb470dd9a52458b4e95ef93166fdf1db579a51d2847","created_at":"2026-12-11T14:05:10.699729+00:00","yanked_reason":null,"preferred-target":"wasm"}
