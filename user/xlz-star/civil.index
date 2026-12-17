@@ -1,0 +1,1 @@
+{"deps":{"moonbitlang/x":"0.5.9"},"name":"xlz-star/civil","yanked":false,"license":"MIT","version":"0.1.0","checksum":"3ecf42c516ac642af166f5ec455b81b4329d8e89685626a865859a9287bacd64","created_at":"2026-12-17T01:04:04.034374+00:00","description":"Civil dates, calendar navigation, event spans and overlapping event layout.","yanked_reason":null,"preferred-target":"native"}
