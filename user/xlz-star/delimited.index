@@ -1,0 +1,1 @@
+{"deps":{"moonbitlang/x":"0.5.7"},"name":"xlz-star/delimited","yanked":false,"license":"MIT","version":"0.1.0","checksum":"e16c27ec7c55527bffbef2cb56a2b16fb562b89d4d62d840f57b238db7a1959f","created_at":"2026-12-17T01:04:13.906495+00:00","description":"Tolerant CSV and TSV decoding, diagnostics and format-preserving serialization","yanked_reason":null}
