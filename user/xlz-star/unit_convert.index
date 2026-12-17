@@ -1,0 +1,1 @@
+{"deps":{"xlz-star/calc_engine":"0.1.0"},"name":"xlz-star/unit_convert","yanked":false,"license":"MIT","version":"0.1.0","checksum":"bff26beec21f518a90066262aa686cee683a41e89d6d700740598502c6c902e4","created_at":"2026-12-17T01:04:01.648236+00:00","description":"Unit, angle and exact unsigned integer radix conversions.","yanked_reason":null,"preferred-target":"native"}
